@@ -5,10 +5,10 @@
     "type": "(default|mashup|dev)"
     "skins": [
       {
-        "model": "<namespace>:skinpacks/<packname>/<model1>.cpmmodel
+        "model": "<namespace>:skinpacks/<packname>/<model1>.cpmmodel"
       },
       {
-        "model": "<namespace>:skinpacks/<packname>/<model2>.cpmmodel
+        "model": "<namespace>:skinpacks/<packname>/<model2>.cpmmodel"
       }
     ]
   },
@@ -17,10 +17,10 @@
     "type": "(default|mashup|dev)"
     "skins": [
       {
-        "model": "<namespace>:skinpacks/<pack2>/<model1>.cpmmodel
+        "model": "<namespace>:skinpacks/<pack2>/<model1>.cpmmodel"
       },
       {
-        "model": "<namespace>:skinpacks/<pack2>/<model2>.cpmmodel
+        "model": "<namespace>:skinpacks/<pack2>/<model2>.cpmmodel"
       }
     ]
   }
