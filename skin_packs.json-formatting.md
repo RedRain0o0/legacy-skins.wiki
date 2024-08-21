@@ -2,7 +2,7 @@
 {
   "<namespace>:<packname>": {
     "icon": "<namespace>:textures/skin_packs/<packname>",
-    "type": "(default|mashup|dev)",
+    "type": "(skin|mashup|dev)",
     "skins": [
       {
         "model": "<namespace>:skinpacks/<packname>/<model1>.cpmmodel"
