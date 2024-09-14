@@ -1,5 +1,6 @@
 ```json
 {
+  "schemaVersion": 1,
   "<namespace>:<packname>": {
     "icon": "<namespace>:textures/skin_packs/<packname>",
     "type": "(skin|mashup|dev)",
